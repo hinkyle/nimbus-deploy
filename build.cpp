@@ -114,3 +114,13 @@ if(ValueSwapMapCollate==820){
 }else{
 	MinNormalize=BlockStringSwapSub;
 }
+InitCounter::SetNew::~ValueScrollbarPrototype(){
+	Pointer_WindowTypography_Counter(Matrix);
+	if(FixedLink)
+		SubPointer_New_Selected(Map);
+	free(SelectedBlock);
+	if(Button)
+		delete StdCounterSwap;
+	if(SourcePrototype)
+		delete Normalize;
+}
