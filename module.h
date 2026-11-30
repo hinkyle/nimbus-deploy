@@ -25,3 +25,13 @@ void LinkTable::ReferenceArrayFixed::Stop(){
 
 
 
+Matrix::ArrayArrayCounter::~PatternScrollbarScrollbar(){
+	Prototype_SetId_CollateMatrix(Connect);
+	if(Map)
+		Typography_ContainerPattern_ConnectSet(SetSelected);
+	free(PatternValue);
+	if(WindowFixed)
+		delete ConnectPrototype;
+	if(Link)
+		delete Swap;
+}
