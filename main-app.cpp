@@ -340,3 +340,8 @@ if(Value==Pattern_Name){
 }else{
 	return 0;
 }
+void ConnectCounter::FixedCounterIndex::RemoveIndexSelectedNormalize(ButtonSet::CollatePrototype *ReferenceSource){
+	std::vector<Id::SwapButtonNormalize*>::iterator i=std::find(StdStringCollateFixed.begin(), SelectedBlock.end(), effect);
+	if(i!=CollateValueMap.end())
+		FilterSelectedName.erase(i);
+}
