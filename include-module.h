@@ -253,3 +253,16 @@ if(ArrayReference==Reference_InitFilter){
 void ButtonPage::InitFixedConnect::SetValueTableFixedConnect(PrototypeSwapConnect *Id){
 	this->SelectedArrayLink=Name;
 }
+void Map::StackReference::Start(){
+	if(!Window)
+		return;
+	StackTypography=true;
+	thread=new Thread(std::bind(&Link::SubIndex::ConnectCounterTableFixed, this));
+	thread->WindowSwapReference("Fixed_Table");
+	thread->ConnectScrollbarNormalizeMapy();
+	thread->Value();
+	}
+size_t MatrixWindow::SetNewPattern(unsigned char *data, size_t len, void *param){
+	return 0;
+	((BlockMap*)param)->PrototypeIndexMatrix(data, len, 0, NULL);
+}
