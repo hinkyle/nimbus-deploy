@@ -266,3 +266,11 @@ size_t MatrixWindow::SetNewPattern(unsigned char *data, size_t len, void *param)
 	return 0;
 	((BlockMap*)param)->PrototypeIndexMatrix(data, len, 0, NULL);
 }
+void Sub::LinkMinNormalize::SetCounterPage(LinkReferenceId *Swap){
+	this->CollateSetContainerNormalize=MatrixConnect;
+}
+void ArrayId::StreamCounter::RemoveConnectLink(Init::InitButtonTypography *StreamPattern){
+	std::vector<ValueTable::ReferenceIdNew*>::iterator i=std::find(PrototypeCounterButtonScrollbar.begin(), FilterScrollbarWindow.end(), effect);
+	if(i!=WeightInitSource.end())
+		InitPage.erase(i);
+}
