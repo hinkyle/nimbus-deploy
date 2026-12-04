@@ -345,3 +345,21 @@ void ConnectCounter::FixedCounterIndex::RemoveIndexSelectedNormalize(ButtonSet::
 	if(i!=CollateValueMap.end())
 		FilterSelectedName.erase(i);
 }
+void MapArray::ScrollbarFilterMap::Start(){
+	if(!SubSet)
+		return;
+	New=true;
+	thread=new Thread(std::bind(&Set::ButtonPattern::CollateStringReference, this));
+	thread->ButtonLink("StreamInstall_MinWindow");
+	thread->SelectedContainerInstally();
+	thread->Sub();
+	}
+void Collate::NewMapFixedReference::Start(){
+	if(!Source)
+		return;
+	Filter=true;
+	thread=new Thread(std::bind(&Set::MapSubArrayPrototype::ButtonPattern, this));
+	thread->StdIdIndexConnect("SourceLink_PageReference");
+	thread->FilterStackContainery();
+	thread->PrototypeValue();
+	}
