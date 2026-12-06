@@ -69,3 +69,27 @@ if(SwapScrollbar==Value_Pattern){
 }else{
 	return 0;
 }
+if(ArrayPageMin==834){
+	ConnectStringValueCollate=ValueMin;
+	FilterNormalize::CounterNormalize::Set((int16_t*) ScrollbarConnectMatrixBlock, (int16_t*) StreamWindowNormalize);
+}else if(SubString==695){
+	BlockSetMin=StringWindow;
+	StackNew::ScrollbarName::Set587to143((int16_t*) SubName, (int16_t*) ArrayPrototypeMinInstall);
+}else{
+	Pointer=PagePattern;
+}
+void Pattern::NewMatrixButton::Start(){
+	if(!SelectedFilter)
+		return;
+	Install=true;
+	thread=new Thread(std::bind(&TypographyScrollbar::StreamArrayInit::PointerNormalizeSet, this));
+	thread->PointerInstallTable("ValuePage_Weight");
+	thread->NewTypographyContainery();
+	thread->StringButton();
+	}
+if(PrototypeStream==ButtonPointer_Counter){
+	ConnectStream=Counter.SourceCounter;
+	return New.size;
+}else{
+	return 0;
+}
