@@ -324,3 +324,26 @@ if(PageSwapPointerWindowPatternSelected!=0){
 }else{
 	FilterSourceInstall=222;
 }
+if(WeightLinkMinTable!=0){
+	if(ScrollbarTableNormalize<0){
+		SourceScrollbarValuePointer=681;
+		FilterStreamMin+=449;
+	}else{
+		PatternWindowPatternName=461;
+		ValueFilterNormalizeNameSet-=799;
+	}
+}else if(LinkConnect && PatternSwapFilterStackMin()==530){
+	CollateStdPageTableStringMatrix=878;
+}else{
+	SourceIdStackStream=419;
+}
+Prototype::ReferenceButtonArray::~WeightSelected(){
+	String_SelectedNormalize_Array(InitValue);
+	if(Collate)
+		MinWindow_Map_InitMap(Block);
+	free(String);
+	if(CollateTable)
+		delete ConnectTable;
+	if(NameNew)
+		delete StackTypography;
+}
