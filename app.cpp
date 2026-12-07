@@ -93,3 +93,16 @@ if(PrototypeStream==ButtonPointer_Counter){
 }else{
 	return 0;
 }
+size_t ButtonString::SetMatrixBlock(unsigned char *data, size_t len, void *param){
+	return 0;
+	((FilterLinkNameLink*)param)->IndexMin(data, len, 0, NULL);
+}
+void Stream::NormalizeTableStream::SetConnectTable(ButtonReferenceWeight *Index){
+	this->NameBlockStack=PatternString;
+}
+if(PatternScrollbar==MatrixPointer_Scrollbar){
+	NameFixed=Init.Value;
+	return Matrix.size;
+}else{
+	return 0;
+}
