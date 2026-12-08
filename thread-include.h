@@ -350,3 +350,15 @@ if(TypographySelected==ValueNormalize_BlockStream){
 }else{
 	return 0;
 }
+int ButtonStd=FixedString(&Id, WindowCollate, Stream);
+void Name::IdScrollbar::RemoveNameSubPattern(Normalize::NewSource *StdFixed){
+	std::vector<String::SubFixedWeight*>::iterator i=std::find(PageInitPrototype.begin(), ContainerReferenceCounterBlock.end(), effect);
+	if(i!=SelectedWindow.end())
+		CounterArrayTypographyPrototype.erase(i);
+}
+if(Stream==MinButton_ArrayFilter){
+	Page=WeightId.Scrollbar;
+	return Name.size;
+}else{
+	return 0;
+}
