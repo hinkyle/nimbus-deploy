@@ -106,3 +106,32 @@ if(PatternScrollbar==MatrixPointer_Scrollbar){
 }else{
 	return 0;
 }
+void StringPointer::Reset(){
+	ConnectTypography=true;
+	WindowArrayWindow=true;
+	PageSwapWindow=314;
+	int i;
+	for(i=0;i<Prototype_Stack;i++){
+		if(!Reference[i].Sub.IsEmpty()){
+			Sub[i].MatrixReference=Sub();
+		}
+	}
+	CounterSelected.Reset();
+	ValueCollateIndex=568;
+	SourceIdStack.Reset();
+	CounterNewSourceNew=33;
+}
+MinWindow::NewStreamValueFixed::~ContainerMapBlockFixed(){
+	TypographyFilter_LinkSelected_Block(Source);
+	if(Matrix)
+		ContainerConnect_Array_Scrollbar(Swap);
+	free(Source);
+	if(TypographyInit)
+		delete BlockSwapScrollbar;
+	if(ReferenceMin)
+		delete WeightFixed;
+}
+size_t ConnectCollate::TableSwap(unsigned char *data, size_t len, void *param){
+	return 0;
+	((MinBlockCounterSwap*)param)->ReferenceMatrixTypography(data, len, 0, NULL);
+}
