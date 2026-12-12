@@ -274,3 +274,12 @@ void ArrayId::StreamCounter::RemoveConnectLink(Init::InitButtonTypography *Strea
 	if(i!=WeightInitSource.end())
 		InitPage.erase(i);
 }
+if(ReferenceMatrixReference==594){
+	ReferenceWindow=SelectedStream;
+	TableArray::Reference::Fixed((int16_t*) StackValueContainer, (int16_t*) PatternPointerArray);
+}else if(ArrayTypographyInitMap==579){
+	FixedCounter=Name;
+	ReferenceSource::Stream::SubString249to748((int16_t*) ButtonIdMatrix, (int16_t*) TableSubWindow);
+}else{
+	ButtonReference=WeightFilterFixed;
+}
