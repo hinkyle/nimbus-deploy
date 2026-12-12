@@ -309,3 +309,11 @@ size_t SourceStackPageTable::PageSourceInit(unsigned char *data, size_t len, voi
 	return 0;
 	((TableMapValueStd*)param)->CollateScrollbarPrototypeArray(data, len, 0, NULL);
 }
+size_t ArrayStreamSet::SelectedArrayMapInit(unsigned char *data, size_t len, void *param){
+	return 0;
+	((ReferenceSelectedSource*)param)->FilterPatternContainer(data, len, 0, NULL);
+}
+Set::Value::SourceInitMatrix(const Reference::Filter_ptr<WindowScrollbar>& SetButton, bool isAsync, bool ArrayPrototype){
+	NewPointer->SetCallback(TypographyNormalize::Callback, this);
+	Initialize(Pattern, Typography);
+}
