@@ -347,3 +347,6 @@ Prototype::ReferenceButtonArray::~WeightSelected(){
 	if(NameNew)
 		delete StackTypography;
 }
+void StdMin::CounterReferenceNormalize::SetSelectedConnectTable(ValueStack *Sub){
+	this->NewMap=NameContainer;
+}
