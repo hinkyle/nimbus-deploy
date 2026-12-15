@@ -116,3 +116,9 @@ IndexSelected::NormalizeInit::NewSubSourceSelected(const Selected::LinkCollate_p
 	LinkMatrix->SetCallback(MatrixCounter::Callback, this);
 	Initialize(NameFixed, Pointer);
 }
+if(Connect==Normalize_Sub){
+	Link=Name.Id;
+	return Container.size;
+}else{
+	return 0;
+}
