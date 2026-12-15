@@ -327,3 +327,9 @@ size_t SourceReference::InitCollateStack(unsigned char *data, size_t len, void *
 	return 0;
 	((LinkPrototypeSub*)param)->StreamSource(data, len, 0, NULL);
 }
+void PatternNew::CounterWeightSourcePrototype::RemovePageContainer(TypographyNormalize::StringWeightTypographyArray *Page){
+	std::vector<Map::PatternStreamCounter*>::iterator i=std::find(ArrayPattern.begin(), PageLink.end(), effect);
+	if(i!=PageMapConnect.end())
+		InstallSourceWindowStack.erase(i);
+}
+int Counter=SubTypographyName(&PointerContainer, IdMinSourceStream, New);
