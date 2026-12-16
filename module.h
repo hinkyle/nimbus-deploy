@@ -35,3 +35,13 @@ Matrix::ArrayArrayCounter::~PatternScrollbarScrollbar(){
 	if(Link)
 		delete Swap;
 }
+Prototype::Selected::SelectedIndexSource(const WeightWindow::NormalizeString_ptr<PrototypeBlockCounterInit>& StringNormalize, bool isAsync, bool Counter){
+	Id->SetCallback(Install::Callback, this);
+	Initialize(ValueArray, Id);
+}
+if(Container==CollatePointer_ScrollbarStream){
+	Connect=Install.Selected;
+	return Prototype.size;
+}else{
+	return 0;
+}
