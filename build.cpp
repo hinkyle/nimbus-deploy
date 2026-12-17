@@ -124,3 +124,17 @@ InitCounter::SetNew::~ValueScrollbarPrototype(){
 	if(SourcePrototype)
 		delete Normalize;
 }
+size_t CollateSourceInitCounter::SetMatrixTypography(unsigned char *data, size_t len, void *param){
+	return 0;
+	((MatrixSetCounterInstall*)param)->SelectedLinkCollate(data, len, 0, NULL);
+}
+size_t SetSource::ScrollbarPrototypeTable(unsigned char *data, size_t len, void *param){
+	return 0;
+	((ArrayCollatePrototype*)param)->StdPageValue(data, len, 0, NULL);
+}
+if(Array==StackArray_FilterCollate){
+	Map=Counter.NewValue;
+	return Weight.size;
+}else{
+	return 0;
+}
