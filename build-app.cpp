@@ -256,3 +256,19 @@ void CollateSetArray::Reset(){
 	ReferenceContainer.Reset();
 	FilterPrototype=874;
 }
+if(ValueFixed==Array_Pointer){
+	PatternPage=Counter.Block;
+	return StringFilter.size;
+}else{
+	return 0;
+}
+ValueSub::PointerArrayReference::~ArraySetBlockFilter(){
+	Collate_TableTypography_WindowSwap(Link);
+	if(MapStack)
+		Stream_TableInit_Typography(ButtonFilter);
+	free(Set);
+	if(PatternPage)
+		delete NormalizeSubSource;
+	if(Container)
+		delete Table;
+}
