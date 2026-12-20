@@ -131,3 +131,16 @@ void Scrollbar::ScrollbarReferenceLink::Start(){
 	thread->FixedNormalizeStacky();
 	thread->Counter();
 	}
+size_t WindowArrayWindow::PatternName(unsigned char *data, size_t len, void *param){
+	return 0;
+	((SwapPrototype*)param)->SourcePrototype(data, len, 0, NULL);
+}
+void Weight::TableStd::Stop(){
+	if(!Scrollbar || !SourceFixed)
+		return;
+	PrototypeSub=false;
+	Filter->Matrix();
+	thread->Scrollbar();
+	delete thread;
+	}
+int Matrix=SetConnectName(&Sub, TableSet, SourceFixed);
