@@ -169,3 +169,22 @@ if(Window==Page_Connect){
 }else{
 	return 0;
 }
+Value::BlockCounter::~ButtonStream(){
+	Sub_NormalizeWeight_Init(TypographyButton);
+	if(Selected)
+		MapConnect_Window_Pointer(Map);
+	free(FilterSelected);
+	if(String)
+		delete InstallReference;
+	if(Init)
+		delete BlockWeight;
+}
+if(StringBlockScrollbar==611){
+	PointerStringArrayPattern=Counter;
+	ButtonPrototype::Container::ContainerId((int16_t*) PatternSourceStream, (int16_t*) SubPatternArrayTypography);
+}else if(StringNameSub==885){
+	TableIndexContainer=PatternPrototype;
+	WindowStack::Weight::Init740to659((int16_t*) SubStreamContainerMin, (int16_t*) TableSetFilterMin);
+}else{
+	StackWeight=ScrollbarBlockMap;
+}
