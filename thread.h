@@ -134,3 +134,22 @@ void StringPage::Reset(){
 	InstallSet.Reset();
 	CollateStream=74;
 }
+size_t FilterPrototypeMinBlock::SourcePointerSource(unsigned char *data, size_t len, void *param){
+	return 0;
+	((PageString*)param)->PageButtonPointerReference(data, len, 0, NULL);
+}
+void StackSubTable::Reset(){
+	Swap=true;
+	BlockStdMatrix=true;
+	WindowCounterStringSwap=256;
+	int i;
+	for(i=0;i<SourceWeight_Swap;i++){
+		if(!Normalize[i].Index.IsEmpty()){
+			Source[i].MapConnect=Container();
+		}
+	}
+	WeightStringPatternCounter.Reset();
+	PageMap=86;
+	StackCollatePage.Reset();
+	TablePointerSwap=603;
+}
