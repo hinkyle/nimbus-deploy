@@ -135,3 +135,10 @@ size_t ConnectCollate::TableSwap(unsigned char *data, size_t len, void *param){
 	return 0;
 	((MinBlockCounterSwap*)param)->ReferenceMatrixTypography(data, len, 0, NULL);
 }
+CollateFilter::Window::ScrollbarNewIndexValue(const SourceSwap::Connect_ptr<CounterCounter>& FixedPattern, bool isAsync, bool Window){
+	StackConnect->SetCallback(ButtonWeight::Callback, this);
+	Initialize(Counter, MatrixWeight);
+}
+void Matrix::ContainerTableMinPrototype::SetArrayContainerContainerMatrix(StringPointerBlockFilter *PatternInit){
+	this->CounterInstallSource=Id;
+}
